@@ -72,7 +72,7 @@ add('together',null,'after','After the finish',
     '<div class="print '+races[i].id+'"><div class="photo">'+media(x)+'</div><small>'+esc(x.title)+star+esc(races[i].date)+'</small></div>'
   ).join('')+'</div>',true);
 add('letter',null,'letter','Closing letter',
-  '<div class="paper"><h2>For Lindsay</h2>'+note(letter)+'</div>',true);
+  '<div class="paper"><h2>Lindsay</h2>'+note(letter)+'</div>',true);
 
 page.addEventListener('error',event=>{
   const el=event.target;
