@@ -64,7 +64,7 @@ for (const [index,r] of races.entries()) {
   if (showRaceReflections) add(r.id+'-reflection',r,'reflection','Reflection',dateline(r)+'<h2>Reflection</h2>'+note(r.reflection));
 }
 add('year',null,'recap','The year in review',
-  '<small class="ruled">2026</small><h2>Two firsts</h2><div class="duo">'+races.map(r=>
+  '<small class="ruled">2026</small><h2>Two firsts.<br>Two incredible finishes.</h2><div class="duo">'+races.map(r=>
     '<article class="'+r.id+'">'+stamp(r)+'<div><small>'+esc(r.name)+'</small><h3>'+result(r)+'</h3><small>'+source(r)+'</small></div></article>'
   ).join('')+'</div>',true);
 add('together',null,'after','After the finish',

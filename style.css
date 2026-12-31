@@ -199,7 +199,7 @@ h1{
 .finish .ruled,.duo small:last-child{letter-spacing:.2em}
 .recap .sheet{width:min(100%,1030px)}
 .recap h2,.after h2,.paper h2{font-style:italic;font-weight:410}
-.recap h2{margin:.28em 0 .54em;font-size:min(16vw,12dvh)}
+.recap h2{margin:.28em 0 .54em;font-size:min(8.7vw,9dvh,96px);line-height:1.08}
 .duo{display:grid;grid-template-columns:1fr 1fr}
 .duo article+article{border-left:1px solid var(--hair)}
 .duo .stamp{--size:clamp(78px,12dvh,115px);margin-bottom:34px}
