@@ -2,14 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf6ec">
 <meta name="robots" content="noindex,nofollow">
-<title>LK26 · Coming soon</title>
-<style>
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;background:#f6f3eb;color:#38675e}
-h1{font:italic clamp(5rem,16vw,10rem)/1 Georgia,serif;letter-spacing:-.07em;margin:0}
-p{font:600 .75rem Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin:2rem 0}
-</style>
+<title>Lindsay Kelly · 2026 Race Journal</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c4b4a'/%3E%3Cpath fill='%23faf6ec' d='M12 16h15l-.4 1.5-4 1L14 46h4q5 0 10-9h1l-4 11H4l.5-1.5 3-1 8-27-4-1zM32 16h14l-.5 1.5-3.5 1-4 13 16-13-4-1 .5-1.5H62l-.5 1.5-4 1L43 31l6 14 2 1-.5 2h-8l-5-15-4 12.5 3.5 1-.5 1.5H25l6-13 5-16.5-4.5-1z'/%3E%3Ccircle cx='55.5' cy='45.5' r='3.2' fill='%23eb935b'/%3E%3C/svg%3E">
+<link rel="preload" as="font" href="fonts/newsreader-italic.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="fonts/dm-sans.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="panorama.js"></script><script defer src="motion.js"></script>
+<script defer src="content.js"></script><script defer src="journal.js"></script>
 </head>
-<body><main><h1>LK26</h1><p>Coming soon</p></main></body>
+<body>
+<div id="landscape" aria-hidden="true"></div>
+<header>
+  <button id="home" aria-label="Cover">LK<span>.</span></button>
+  <span id="masthead" class="label">Race journal</span>
+  <button id="menu" aria-haspopup="dialog" aria-controls="chapters">Chapters <svg aria-hidden="true" viewBox="0 0 24 14"><path d="M1 3H23M1 11H23"/></svg></button>
+</header>
+<main id="page" tabindex="-1"></main>
+<footer>
+  <button id="prev" aria-label="Previous page"><svg aria-hidden="true" viewBox="0 0 26 16"><path d="M25 8H2M9 1L2 8l7 7"/></svg></button>
+  <span id="count" aria-live="polite" aria-atomic="true"></span>
+  <button id="next"><span>Begin</span><svg aria-hidden="true" viewBox="0 0 26 16"><path d="M1 8H24M17 1l7 7-7 7"/></svg></button>
+</footer>
+<dialog id="chapters" aria-labelledby="contents">
+  <div class="dialog-title"><h2 id="contents">Chapters</h2>
+  <button id="close" aria-label="Close chapters" autofocus><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 2l16 16M2 18L18 2"/></svg></button></div>
+  <nav aria-label="Jump to a chapter"></nav>
+</dialog>
+</body>
 </html>
