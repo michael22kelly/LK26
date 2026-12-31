@@ -15,7 +15,7 @@ const races = [
  time:"5:53:47",source:"Garmin estimate including transitions",official:"5:53:47",bib:460,division:"F30–34",
  // IRONMAN tracker. Preserve the displayed totals independently of rounded splits.
  splits:[
-  ["Swim","46:51","2:26 / 100 m"],
+  ["Swim","46:51","2:13 / 100 yd"],
   ["T1","10:41",""],
   ["Bike","3:00:13","18.68 mph"],
   ["T2","5:28",""],
