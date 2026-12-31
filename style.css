@@ -1,3 +1,5 @@
+/* Allura, cover lettering only. See fonts/allura-LICENSE.txt. */
+@font-face{font-family:Allura;src:url(data:font/woff;base64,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) format("woff");font-display:swap}
 @font-face{font-family:Newsreader;src:url(fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Newsreader;src:url(fonts/newsreader-italic.woff2) format("woff2");font-style:italic;font-weight:200 800;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
@@ -136,8 +138,8 @@ body:not(.start) #landscape::after{
 .start #count{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .cover small,.opener small{letter-spacing:.23em}
 h1{
-  font-style:italic;font-size:min(26vw,22.8dvh);font-weight:420;line-height:1.03;
-  letter-spacing:-.027em;padding-right:.075em;margin:.18em 0 .07em;
+  font-family:Allura,Newsreader,serif;font-size:min(28.5vw,22.8dvh);font-weight:400;line-height:1.03;
+  letter-spacing:normal;margin:.12em 0 .15em;
 }
 .year,.ruled{display:flex;align-items:center;justify-content:center;gap:16px}
 .year{font-size:clamp(26px,4.5dvh,54px);line-height:1;letter-spacing:.24em;padding-left:.24em;color:var(--accent);font-variant-numeric:lining-nums}
@@ -148,13 +150,13 @@ h1{
 @media(max-width:520px){
  .cover small,.opener small{letter-spacing:.18em}
  .opener h2{font-size:min(13.5vw,10.7dvh);margin:.42em 0 .28em}
- h1{margin:.28em 0 .18em}
+ h1{margin:.18em 0 .22em}
 }
 @media(max-height:520px){
  :root{--head:46px;--foot:50px}
  body{--scene:50dvh}
  .opener h2,.michigan main.opener h2,.outgoing.michigan.opener h2{font-size:10dvh;margin:.17em auto}
- h1{font-size:20dvh;margin:.14em auto .04em}
+ h1{font-size:19dvh;margin:.08em auto .12em}
  .year{font-size:20px}
 }
 
